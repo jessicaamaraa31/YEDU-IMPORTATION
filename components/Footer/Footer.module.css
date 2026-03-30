@@ -1,0 +1,109 @@
+.footer {
+  padding: var(--space-2xl) 0 var(--space-xl);
+  background: var(--color-near-black);
+  border-top: 1px solid var(--color-border);
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-xl);
+  padding-bottom: var(--space-xl);
+  border-bottom: 1px solid var(--color-border);
+}
+
+@media (min-width: 481px) {
+  .content {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 769px) {
+  .content {
+    grid-template-columns: 2fr 1fr 1fr auto;
+    gap: var(--space-2xl);
+  }
+}
+
+.logo {
+  font-family: var(--font-heading);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: var(--color-white);
+  transition: color var(--duration-normal) var(--ease-smooth);
+}
+
+.logo:hover {
+  color: var(--color-electric-blue);
+}
+
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.links a {
+  font-size: var(--text-sm);
+  color: var(--color-gray-400);
+  transition: color var(--duration-normal) var(--ease-smooth),
+    transform var(--duration-normal) var(--ease-smooth);
+}
+
+.links a:hover {
+  color: var(--color-white);
+  transform: translateX(4px);
+}
+
+.contact {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.contact a {
+  font-size: var(--text-sm);
+  color: var(--color-gray-400);
+  transition: color var(--duration-normal) var(--ease-smooth);
+}
+
+.contact a:hover {
+  color: var(--color-electric-blue);
+}
+
+.social {
+  display: flex;
+  gap: var(--space-md);
+}
+
+.social a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  color: var(--color-gray-500);
+  transition: color var(--duration-normal) var(--ease-smooth),
+    transform var(--duration-normal) var(--ease-smooth);
+}
+
+.social a:hover {
+  color: var(--color-electric-blue);
+  transform: scale(1.15);
+}
+
+.social a:focus-visible {
+  outline: 2px solid var(--color-electric-blue);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
+}
+
+.bottom {
+  padding-top: var(--space-lg);
+}
+
+.copyright {
+  font-size: var(--text-xs);
+  color: var(--color-gray-500);
+}
